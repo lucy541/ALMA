@@ -1,0 +1,35 @@
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local dev database (SQLite fallback)
+backend/dev.db
+*.db
+
+# Uploaded resumes (user data — never commit)
+backend/uploads/
+
+# Node / Next.js
+node_modules/
+frontend/.next/
+frontend/out/
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Build caches / local tool state
+frontend/tsconfig.tsbuildinfo
+.playwright-cli/
+.claude/settings.local.json

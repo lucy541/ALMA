@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f6f8fb;
+}
+
+body {
+  margin: 0;
+  color: #1d2632;
+  background:
+    linear-gradient(90deg, rgba(111, 136, 120, 0.08) 1px, transparent 1px),
+    linear-gradient(rgba(111, 136, 120, 0.06) 1px, transparent 1px),
+    #f6f8fb;
+  background-size: 34px 34px;
+}
+
+button,
+input {
+  font: inherit;
+}
